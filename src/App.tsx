@@ -374,29 +374,31 @@ function HeroSection() {
                             <span className="text-[#d4a853] font-display text-xl">1966</span>
                           </div>
                           <div className="flex-1">
-                            <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Fundación</h4>
+                            <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Fundación - 30 de Octubre</h4>
                             <p className="text-white/60 text-xs leading-relaxed">
-                              Se fundó la primera institución de transporte con el nombre de <span className="text-white">Tte. Gral. German Busch</span>, 
-                              integrada por choferes pioneros del transporte beniano que vieron la necesidad de organizar 
-                              el servicio de taxi en la ciudad de Trinidad.
+                              Se fundó en la ciudad de la Santísima Trinidad la primera institución de transporte de cuatro ruedas 
+                              con el nombre de <span className="text-white">Tte. Gral. German Busch</span>, integrado por choferes de 
+                              camionetas y camioncitos. Son considerados <span className="text-white">pioneros del transporte Beniano</span> al 
+                              tratar de abrir vías camineras entre la ciudad de Trinidad y la ciudad de Santa Cruz de la Sierra.
                             </p>
                           </div>
                         </div>
 
                         <div className="border-t border-white/10" />
 
-                        {/* 1977 */}
+                        {/* 1977-1978 */}
                         <div className="flex gap-3">
                           <div className="flex-shrink-0 w-14 text-center">
-                            <span className="text-[#d4a853] font-display text-xl">1977</span>
+                            <span className="text-[#d4a853] font-display text-lg">1977</span>
                           </div>
                           <div className="flex-1">
                             <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Modernización de la Flota</h4>
                             <p className="text-white/60 text-xs leading-relaxed">
-                              Llegaron los 40 automóviles <span className="text-[#3b82f6]">Datsun 120 Y</span> gracias a las gestiones de 
-                              <span className="text-white"> Mario Uriona</span> y <span className="text-white">Omar Vignaud</span>, 
-                              marcando un hito en la modernización del transporte público en Trinidad y 
-                              mejorando significativamente la calidad del servicio a la ciudadanía.
+                              Gracias a la gestión de los pioneros del transporte <span className="text-white">Mario Uriona</span> y 
+                              <span className="text-white"> Omar Vignaud</span>, y el apoyo del gobierno del 
+                              <span className="text-white"> General Hugo Banzer</span>, llegaron los 
+                              <span className="text-[#3b82f6]"> 40 autos Datsun 120 </span> para el servicio público de la Ciudad de Trinidad. 
+                              A partir de este acontecimiento fue la primera institución organizada del transporte urbano de sindicato de taxis.
                             </p>
                           </div>
                         </div>
@@ -409,28 +411,14 @@ function HeroSection() {
                             <span className="text-[#d4a853] font-display text-xl">1988</span>
                           </div>
                           <div className="flex-1">
-                            <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Constitución Legal</h4>
+                            <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Constitución Legal - 17 de Mayo</h4>
                             <p className="text-white/60 text-xs leading-relaxed">
-                              Mediante <span className="text-white">Resolución Suprema N° 204263</span> del 29 de abril de 1988, 
-                              se crea oficialmente el Sindicato de Transportistas en Automóvil "Tte. Gral. German Busch", 
-                              otorgándole personería jurídica y reconocimiento legal ante las autoridades bolivianas.
-                            </p>
-                          </div>
-                        </div>
-
-                        <div className="border-t border-white/10" />
-
-                        {/* Actualidad */}
-                        <div className="flex gap-3">
-                          <div className="flex-shrink-0 w-14 text-center">
-                            <span className="text-[#d4a853] font-display text-xl">Hoy</span>
-                          </div>
-                          <div className="flex-1">
-                            <h4 className="text-[#d4a853] font-semibold text-sm mb-1">Servicio Continuo</h4>
-                            <p className="text-white/60 text-xs leading-relaxed">
-                              Con más de <span className="text-white">58 años de trayectoria</span>, el sindicato continúa 
-                              comprometido con brindar un servicio de transporte seguro, confiable y eficiente 
-                              a todos los habitantes y visitantes de Trinidad, la capital del Beni.
+                              En la ciudad de La Paz, mediante <span className="text-white">Resolución Suprema N° 204263</span> durante 
+                              el gobierno de <span className="text-white">Víctor Paz Estensoro</span>, se crea oficialmente el 
+                              <span className="text-white"> SINDICATO DE TAXIS TTE. GRAL. GERMAN BUSCH</span>, con su estatuto orgánico 
+                              y reglamento interno, quedando legalmente constituido y afiliado a la 
+                              <span className="text-white"> Federación de Transportistas 18 de Noviembre del Beni</span> y la 
+                              Confederación Sindical de Choferes de Bolivia.
                             </p>
                           </div>
                         </div>
