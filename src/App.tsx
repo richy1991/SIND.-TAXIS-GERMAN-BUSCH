@@ -1036,7 +1036,6 @@ function GaleriaSection() {
     { type: 'foto', src: '/images/WhatsApp%20Image%202026-02-17%20at%2010.06.41%20AM.jpeg', title: 'Trabajo Diario', desc: 'Servicio en las calles de Trinidad' },
     { type: 'foto', src: '/images/WhatsApp%20Image%202026-02-17%20at%2010.06.41%20AM%20(1).jpeg', title: 'Atención al Cliente', desc: 'Siempre con una sonrisa' },
     { type: 'foto', src: '/images/WhatsApp%20Image%202026-02-17%20at%2010.06.41%20AM%20(2).jpeg', title: 'Rutas Urbanas', desc: 'Conectando la ciudad' },
-    { type: 'foto', src: '/images/WhatsApp%20Image%202026-02-19%20at%2012.16.16%20AM.jpeg', title: 'Eventos Comunitarios', desc: 'Apoyando a Trinidad' },
     { type: 'foto', src: '/images/aeropuerto1.jpeg', title: 'Aeropuerto', desc: 'Servicio de traslado' },
     { type: 'foto', src: '/images/aeropuerto2.jpeg', title: 'Llegadas', desc: 'Esperando pasajeros' },
   ];
